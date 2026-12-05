@@ -1,0 +1,3 @@
+# Garante que arquivos SQL sejam identificados pelo GitHub Linguist como SQL.
+*.sql linguist-language=SQL
+*.sql linguist-detectable=true
